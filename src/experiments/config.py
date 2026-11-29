@@ -44,7 +44,10 @@ def load_suite() -> list[CVRPInstance]:
 # GA configurations
 # --------------------------------------------------------------------------
 # Headline CW-vs-GA comparison (10 seeds per instance).
-GA_MAIN = dict(pop_size=100, mutation_rate=0.05, generations=300, elite_size=2, tournament_k=3)
+# The GA uses the optimal-split decoder, a CW+2opt-seeded initial
+# individual and 5% random immigrants (see src/cvrp/ga.py).
+GA_MAIN = dict(pop_size=200, mutation_rate=0.10, generations=500,
+               elite_size=2, tournament_k=2, immigrant_rate=0.05)
 GA_MAIN_SEEDS = list(range(10))
 
 # Parameter sweep: pop x mutation x generations on a size-stratified subset,

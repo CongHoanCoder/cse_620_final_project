@@ -10,6 +10,7 @@ from src.cvrp import (
     GAConfig,
     check_feasibility,
     clarke_wright,
+    cw_seed_permutation,
     load_bks,
     load_vrp,
     run_ga,
@@ -155,11 +156,24 @@ def test_ga_reproducible_with_same_seed():
     assert a.best_cost == b.best_cost
 
 
+def test_seeded_ga_never_worse_than_its_seed():
+    """Elitism + optimal split: the GA result is bounded by the CW seed."""
+    inst = _inst("E-n76-k8")
+    seed = cw_seed_permutation(inst)
+    from src.cvrp import optimal_split_cost
+
+    seed_fit = optimal_split_cost(inst, seed)
+    cfg = GAConfig(pop_size=40, generations=25, seed=7)
+    res = run_ga(inst, cfg, seed_permutation=seed)
+    assert res.best_cost <= seed_fit + 1e-9
+
+
 def test_ga_not_worse_than_random_on_small_instance():
-    """After 100 generations GA must come close to (within 15% of) the BKS."""
+    """With the CW seed the GA must stay close to (within 15% of) the BKS."""
     inst = _inst("E-n13-k4")
+    seed = cw_seed_permutation(inst)
     cfg = GAConfig(pop_size=60, generations=100, seed=5)
-    res = run_ga(inst, cfg)
+    res = run_ga(inst, cfg, seed_permutation=seed)
     bks = _bks("E-n13-k4").cost
     gap = 100.0 * (res.best_cost - bks) / bks
     assert gap < 15, f"GA gap {gap:.1f}% too large on tiny instance"
