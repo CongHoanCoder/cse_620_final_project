@@ -1,0 +1,24 @@
+node,name,address,latitude,longitude,assumed_households,assumed_demand_lb
+1,"Dare to Care Food Bank (depot)","5803 Fern Valley Road, Louisville, KY 40228",38.156630,-85.653533,0,0
+2,"St. Vincent de Paul Food Pantry","415 E St Catherine St, Louisville, KY 40203",38.236046,-85.748266,55,1650
+3,"Neighborhood House Food Pantry","201 N 25th St, Louisville, KY 40212",38.261944,-85.790873,70,2100
+4,"Sister Visitor Center","2235 W Market St, Louisville, KY 40212",38.258936,-85.788025,45,1350
+5,"Newburg Community Center","4810 Exeter Ave, Louisville, KY 40218",38.180686,-85.670620,60,1800
+6,"Southwest Community Ministries","8504 Terry Rd, Louisville, KY 40258",38.130735,-85.874686,75,2250
+7,"Shively Area Ministries","4415 Dixie Hwy, Louisville, KY 40216",38.160471,-85.832589,40,1200
+8,"South Louisville Community Ministries","415 W Ashland Ave, Louisville, KY 40214",38.185855,-85.768332,50,1500
+9,"Central Louisville Community Ministries","821 S 4th St, Louisville, KY 40203",38.243266,-85.758391,65,1950
+10,"Highlands Community Ministries","1228 E Breckenridge St, Louisville, KY 40204",38.239983,-85.731253,35,1050
+11,"United Crescent Hill Ministries","150 State St, Louisville, KY 40206",38.255733,-85.716198,30,900
+12,"Eastern Area Community Ministries","9104 Westport Rd, Louisville, KY 40242",38.282468,-85.585801,60,1800
+13,"St. Matthews Area Ministries","201 Biltmore Rd, Louisville, KY 40207",38.252596,-85.627803,45,1350
+14,"Fern Creek/Highview United Ministries","9300 Beulah Church Rd, Louisville, KY 40291",38.148530,-85.589554,40,1200
+15,"Jeffersontown Area Ministries","10617 Taylorsville Rd, Jeffersontown, KY 40299",38.190788,-85.558320,50,1500
+16,"Fairdale Area Community Ministries","10616 W Manslick Rd, Fairdale, KY 40118",38.105425,-85.761377,35,1050
+17,"West Louisville Community Ministries","3146 W Broadway, Louisville, KY 40211",38.249372,-85.805539,70,2100
+18,"First Lutheran Church","417 E Broadway, Louisville, KY 40202",38.245571,-85.746675,40,1200
+19,"Bethlehem Baptist Special Ministries","5708 Preston Hwy, Louisville, KY 40219",38.166293,-85.703827,55,1650
+20,"St. John Paul II Mustard Seed Pantry","3539 Goldsmith Ln, Louisville, KY 40220",38.209219,-85.652118,45,1350
+21,"Father Jack Jones Food Pantry","2914 S 3rd St, Louisville, KY 40208",38.206617,-85.764214,60,1800
+22,"St. George's Community Center","1205 S 26th St, Louisville, KY 40210",38.237614,-85.795713,50,1500
+23,"Spiritlife Church of God","6901 Outer Loop, Louisville, KY 40228",38.138069,-85.631625,35,1050

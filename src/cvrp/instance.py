@@ -181,7 +181,13 @@ def load_vrp(path: str | Path) -> CVRPInstance:
             for j in range(i):
                 dist[i][j] = dist[j][i] = weights[pos]
                 pos += 1
+        # coordinates are optional for EXPLICIT matrices (our Louisville
+        # instance carries lat/lon for plotting even though distances come
+        # from the pre-computed road matrix)
         coords_out = None
+        if coords_raw:
+            coords_by_id = {i: (x, y) for i, x, y in coords_raw}
+            coords_out = [coords_by_id[i] for i in range(1, n + 1)]
     else:
         raise ValueError(f"{path.name}: unsupported EDGE_WEIGHT_TYPE {ewt!r}")
 

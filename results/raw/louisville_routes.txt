@@ -1,0 +1,23 @@
+CW+2opt: 354,880 m, 10 routes, 0.000 s  (raw CW 354,880 m)
+  St. Vincent de Paul Food Pantry -> Neighborhood House Food Pantry  [load 3450 lb]
+  Sister Visitor Center -> Bethlehem Baptist Special Ministries  [load 3150 lb]
+  Newburg Community Center -> Southwest Community Ministries  [load 3450 lb]
+  Shively Area Ministries -> St. John Paul II Mustard Seed Pantry  [load 3300 lb]
+  South Louisville Community Ministries -> West Louisville Community Ministries  [load 3150 lb]
+  Central Louisville Community Ministries -> Dare to Care Food Bank (depot) -> Highlands Community Ministries  [load 3600 lb]
+  United Crescent Hill Ministries -> Eastern Area Community Ministries  [load 3150 lb]
+  Fern Creek/Highview United Ministries -> St. Matthews Area Ministries -> St. George's Community Center  [load 3750 lb]
+  Jeffersontown Area Ministries -> First Lutheran Church  [load 2700 lb]
+  Fairdale Area Community Ministries -> Father Jack Jones Food Pantry  [load 3600 lb]
+
+GA (best of 10 seeds): 351,603 m, 10 routes
+  Newburg Community Center -> Southwest Community Ministries  [load 3450 lb]
+  Neighborhood House Food Pantry -> St. Vincent de Paul Food Pantry  [load 3450 lb]
+  Sister Visitor Center -> Bethlehem Baptist Special Ministries  [load 3150 lb]
+  St. John Paul II Mustard Seed Pantry -> Shively Area Ministries  [load 3300 lb]
+  Fairdale Area Community Ministries -> Father Jack Jones Food Pantry  [load 3600 lb]
+  Jeffersontown Area Ministries -> Dare to Care Food Bank (depot) -> West Louisville Community Ministries  [load 3900 lb]
+  First Lutheran Church  [load 1650 lb]
+  United Crescent Hill Ministries -> Eastern Area Community Ministries  [load 3150 lb]
+  Central Louisville Community Ministries -> South Louisville Community Ministries -> Highlands Community Ministries  [load 3900 lb]
+  Fern Creek/Highview United Ministries -> St. Matthews Area Ministries -> St. George's Community Center  [load 3750 lb]

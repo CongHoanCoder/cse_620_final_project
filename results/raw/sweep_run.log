@@ -1,0 +1,8 @@
+instances=6 configs=27 seeds=5 total runs=810
+  50/810 runs | elapsed 0.3 min | ETA 4.9 min
+  100/810 runs | elapsed 1.1 min | ETA 7.6 min
+  150/810 runs | elapsed 2.2 min | ETA 9.8 min
+  200/810 runs | elapsed 2.7 min | ETA 8.4 min
+  250/810 runs | elapsed 3.9 min | ETA 8.8 min
+  300/810 runs | elapsed 5.4 min | ETA 9.1 min
+  350/810 runs | elapsed 7.2 min | ETA 9.4 min
