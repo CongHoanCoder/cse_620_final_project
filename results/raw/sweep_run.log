@@ -6,3 +6,27 @@ instances=6 configs=27 seeds=5 total runs=810
   250/810 runs | elapsed 3.9 min | ETA 8.8 min
   300/810 runs | elapsed 5.4 min | ETA 9.1 min
   350/810 runs | elapsed 7.2 min | ETA 9.4 min
+  400/810 runs | elapsed 11.1 min | ETA 11.4 min
+  450/810 runs | elapsed 13.3 min | ETA 10.6 min
+  500/810 runs | elapsed 16.2 min | ETA 10.0 min
+  550/810 runs | elapsed 21.8 min | ETA 10.3 min
+  600/810 runs | elapsed 25.4 min | ETA 8.9 min
+  650/810 runs | elapsed 32.1 min | ETA 7.9 min
+  700/810 runs | elapsed 40.0 min | ETA 6.3 min
+  750/810 runs | elapsed 47.4 min | ETA 3.8 min
+  800/810 runs | elapsed 61.3 min | ETA 0.8 min
+
+wrote results/raw/sweep_results.csv (810 rows) in 66.0 min
+feasible: 810/810
+mean gap by pop/mutation:
+pop_size  mutation_rate
+50        0.01             4.89
+          0.05             4.73
+          0.10             4.70
+100       0.01             4.74
+          0.05             4.55
+          0.10             4.35
+200       0.01             4.26
+          0.05             4.13
+          0.10             4.06
+Name: gap_pct, dtype: float64
