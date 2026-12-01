@@ -27,7 +27,12 @@ pantry sites with OSRM road distances).
 ├── report/
 │   ├── report.md              ← final report source (pandoc markdown)
 │   ├── CSE620_Final_Report.pdf← compiled report (6-page body + appendix + refs)
-│   └── figures/               ← copy of the figures embedded in the report
+│   ├── figures/               ← copy of the figures embedded in the report
+│   └── overleaf/              ← standalone LaTeX project for Overleaf
+│       ├── main.tex           ← hand-written LaTeX (same document)
+│       ├── figures/           ← the 6 figures
+│       ├── CSE620_Overleaf.zip← ready-to-upload Overleaf project
+│       └── README.md          ← Overleaf upload instructions
 ├── src/
 │   ├── cvrp/                  ← the solvers (well-commented source)
 │   │   ├── instance.py        ← VRPLIB .vrp/.sol parser, cost & feasibility
@@ -111,6 +116,9 @@ python3 -m src.experiments.metrics
 
 # 7) rebuild the report PDF (needs pandoc + a LaTeX distribution)
 cd report && pandoc report.md -o CSE620_Final_Report.pdf
+#    …or compile the standalone Overleaf project (two pdfLaTeX passes):
+cd report/overleaf && pdflatex main.tex && pdflatex main.tex
+#    …or upload report/overleaf/CSE620_Overleaf.zip directly to Overleaf
 
 # 8) rebuild the slide deck (needs python-pptx)
 python3 scripts/build_slides.py                 # → slides/CSE620_Slides.pptx
