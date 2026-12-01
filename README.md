@@ -25,14 +25,12 @@ pantry sites with OSRM road distances).
 ├── README.md                  ← this file
 ├── requirements.txt
 ├── report/
-│   ├── report.md              ← final report source (pandoc markdown)
-│   ├── CSE620_Final_Report.pdf← compiled report (6-page body + appendix + refs)
-│   ├── figures/               ← copy of the figures embedded in the report
-│   └── overleaf/              ← standalone LaTeX project for Overleaf
-│       ├── main.tex           ← IEEE conference version (IEEEtran, primary)
-│       ├── main_article.tex   ← single-column variant (reference)
+│   └── overleaf/              ← the final report (IEEE LaTeX project)
+│       ├── main.tex           ← report source (IEEEtran conference format)
+│       ├── main.pdf           ← compiled final report (7 pages: body 1–5)
 │       ├── IEEEtran.cls, figures/
-│       ├── CSE620_Overleaf.zip← ready-to-upload Overleaf project (IEEE)
+│       ├── CSE620_Overleaf.zip← ready-to-upload Overleaf project
+│       ├── IEEE Conference Template/ ← the course template (reference)
 │       └── README.md          ← Overleaf upload instructions
 ├── src/
 │   ├── cvrp/                  ← the solvers (well-commented source)
@@ -115,11 +113,8 @@ python3 scripts/make_figures.py                 # → results/figures/fig_*.png|
 # 6) report tables (prints markdown-ready tables)
 python3 -m src.experiments.metrics
 
-# 7) rebuild the report PDF (needs pandoc + a LaTeX distribution)
-cd report && pandoc report.md -o CSE620_Final_Report.pdf
-#    …or compile the standalone Overleaf project (two pdfLaTeX passes):
-cd report/overleaf && pdflatex main.tex && pdflatex main.tex         # IEEE format (primary)
-cd report/overleaf && pdflatex main_article.tex && pdflatex main_article.tex   # single-column variant
+# 7) rebuild the report PDF (needs a LaTeX distribution)
+cd report/overleaf && pdflatex main.tex && pdflatex main.tex   # two passes
 #    …or upload report/overleaf/CSE620_Overleaf.zip directly to Overleaf
 
 # 8) rebuild the slide deck (needs python-pptx)
@@ -142,7 +137,7 @@ immigrants 5%`, seeds `0..9`; sweep grid = `{50,100,200} × {0.01,0.05,0.10} ×
 | `results/raw/louisville_routes.txt` | human-readable route lists with per-route loads |
 | `results/raw/*.log` | console transcripts of the experiment runs |
 | `results/figures/fig_*.png/pdf` | 6 figures: convergence, gap-vs-n, runtime, sensitivity, Louisville map, flowchart |
-| `report/CSE620_Final_Report.pdf` | final report (body ≤ 6 pages; appendix + references extra) |
+| `report/overleaf/main.pdf` | final report, IEEE conference format (body = pages 1–5 ≤ 6; appendices + references = 6–7) |
 
 Headline results: **CW+2opt** mean gap 9.63% (median 7.23%), 0.9 ms/run;
 **GA (best of 10 seeds)** mean gap 5.66% (median 5.15%), 13.7 s/run;
