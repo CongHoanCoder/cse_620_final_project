@@ -7,5 +7,6 @@ report/overleaf/*.aux
 report/overleaf/*.log
 report/overleaf/*.out
 report/overleaf/*.toc
+report/overleaf/*.gz
 
 .pytest_cache/
