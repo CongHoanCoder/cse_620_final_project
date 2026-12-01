@@ -2,7 +2,8 @@
 
 **Title:** Solving the Capacitated Vehicle Routing Problem for Food-Bank Last-Mile
 Deliveries: Clarke-Wright + 2-opt vs. a Genetic Algorithm
-**Team:** [TEAM MEMBER 1], [TEAM MEMBER 2] · CSE 620, University of Louisville, Fall 2026
+**Team:** Cong Hoan Nguyen (c0nguy10@louisville.edu), Anesa Hozdic (a0hozd01@louisville.edu)
+· CSE 620, University of Louisville, Fall 2026
 **Total runtime:** 5:00 (hard limit) · **Recording suggestion:** one screen recording of
 the slide deck (`slides/CSE620_Slides.pptx`) with live terminal demos inserted, plus a
 short face-cam intro. Narrate from this script; keep within the time budget per section.

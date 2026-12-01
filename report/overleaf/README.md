@@ -33,16 +33,14 @@ and upload the six PNGs into a `figures/` folder.
 pdflatex main.tex && pdflatex main.tex   # two passes
 ```
 
-## Placeholders to replace before submission
+## Placeholder to replace before submission
 
-- `[TEAM MEMBER 1]`, `[TEAM MEMBER 2]` — IEEE author blocks near the
-  top of `main.tex`
-- `[Names]` — Time Plan / Team Plan table (Section X, "Time Plan and
-  Team Plan")
 - `[VIDEO LINK -- add before submission, Dec 9]` — Section XIV, "Link
   to 5 Minutes Video"
 
-Search for `[TEAM`, `[Names]` and `[VIDEO` in `main.tex`.
+Search for `[VIDEO` in `main.tex`. The authors (Cong Hoan Nguyen,
+Anesa Hozdic, with UofL e-mail addresses) and the Time Plan / Team Plan
+table already carry the team names.
 
 ## Format notes
 

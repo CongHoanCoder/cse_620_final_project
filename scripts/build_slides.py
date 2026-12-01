@@ -59,7 +59,8 @@ def title_slide() -> None:
 
     tf2 = _tb(s, 0.7, 4.6, 12.0, 2.2)
     for line, bold in [
-        ("[TEAM MEMBER 1], [TEAM MEMBER 2]", True),
+        ("Cong Hoan Nguyen · Anesa Hozdic", True),
+        ("c0nguy10@louisville.edu · a0hozd01@louisville.edu", False),
         ("CSE 620: Combinatorial Optimization", False),
         ("University of Louisville — Fall 2026", False),
     ]:

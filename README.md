@@ -1,6 +1,7 @@
 # CSE 620 Final Project — Solving the Capacitated Vehicle Routing Problem for Food-Bank Last-Mile Deliveries
 
-**Team:** [TEAM MEMBER 1], [TEAM MEMBER 2] · **Course:** CSE 620 Combinatorial
+**Team:** Cong Hoan Nguyen (c0nguy10@louisville.edu), Anesa Hozdic (a0hozd01@louisville.edu)
+· **Course:** CSE 620 Combinatorial
 Optimization, University of Louisville · **Semester:** Fall 2026 · **Due:** Dec 9, 2026
 
 We solve the Capacitated Vehicle Routing Problem (CVRP) for food-bank deliveries,
