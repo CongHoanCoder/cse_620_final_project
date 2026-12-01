@@ -29,9 +29,10 @@ pantry sites with OSRM road distances).
 │   ├── CSE620_Final_Report.pdf← compiled report (6-page body + appendix + refs)
 │   ├── figures/               ← copy of the figures embedded in the report
 │   └── overleaf/              ← standalone LaTeX project for Overleaf
-│       ├── main.tex           ← hand-written LaTeX (same document)
-│       ├── figures/           ← the 6 figures
-│       ├── CSE620_Overleaf.zip← ready-to-upload Overleaf project
+│       ├── main.tex           ← IEEE conference version (IEEEtran, primary)
+│       ├── main_article.tex   ← single-column variant (reference)
+│       ├── IEEEtran.cls, figures/
+│       ├── CSE620_Overleaf.zip← ready-to-upload Overleaf project (IEEE)
 │       └── README.md          ← Overleaf upload instructions
 ├── src/
 │   ├── cvrp/                  ← the solvers (well-commented source)
@@ -117,7 +118,8 @@ python3 -m src.experiments.metrics
 # 7) rebuild the report PDF (needs pandoc + a LaTeX distribution)
 cd report && pandoc report.md -o CSE620_Final_Report.pdf
 #    …or compile the standalone Overleaf project (two pdfLaTeX passes):
-cd report/overleaf && pdflatex main.tex && pdflatex main.tex
+cd report/overleaf && pdflatex main.tex && pdflatex main.tex         # IEEE format (primary)
+cd report/overleaf && pdflatex main_article.tex && pdflatex main_article.tex   # single-column variant
 #    …or upload report/overleaf/CSE620_Overleaf.zip directly to Overleaf
 
 # 8) rebuild the slide deck (needs python-pptx)

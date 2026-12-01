@@ -1,0 +1,5 @@
+# LaTeX build artifacts (the compiled reference PDFs are tracked on purpose)
+report/overleaf/*.aux
+report/overleaf/*.log
+report/overleaf/*.out
+report/overleaf/*.toc
