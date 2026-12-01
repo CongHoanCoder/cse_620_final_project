@@ -1,3 +1,7 @@
+# Python bytecode caches (any depth)
+__pycache__/
+*.py[cod]
+
 # LaTeX build artifacts (the compiled reference PDFs are tracked on purpose)
 report/overleaf/*.aux
 report/overleaf/*.log
