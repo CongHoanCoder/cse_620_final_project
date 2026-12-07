@@ -118,7 +118,8 @@ python3 -m src.experiments.metrics
 cd report/overleaf && pdflatex main.tex && pdflatex main.tex   # two passes
 #    …or upload report/overleaf/CSE620_Overleaf.zip directly to Overleaf
 
-# 8) rebuild the slide deck (needs python-pptx)
+# 8) rebuild the plain fallback deck (needs python-pptx); the presented
+#    deck is slides/CSE_620_Cong_Hoan_&_Hozdic_Anesa_Fall_2026_Combination_&_Optimization.pptx
 python3 scripts/build_slides.py                 # → slides/CSE620_Slides.pptx
 ```
 
@@ -154,6 +155,7 @@ dominates greedy decoding; CW-seeded individual decodes to ≤ CW cost).
 Run with `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1` (a system-installed pytest plugin
 otherwise conflicts with pytest 9).
 
-## 7. Video
+## 7. Links
 
-5-minute walkthrough: **[VIDEO LINK — add before submission]**
+- **Repository:** https://github.com/CongHoanCoder/cse_620_final_project
+- **Video (5 min):** https://www.youtube.com/watch?v=6k1ZOp-kpg8

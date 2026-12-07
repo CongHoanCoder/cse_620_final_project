@@ -5,7 +5,8 @@ Deliveries: Clarke-Wright + 2-opt vs. a Genetic Algorithm
 **Team:** Cong Hoan Nguyen (c0nguy10@louisville.edu), Anesa Hozdic (a0hozd01@louisville.edu)
 · CSE 620, University of Louisville, Fall 2026
 **Total runtime:** 5:00 (hard limit) · **Recording suggestion:** one screen recording of
-the slide deck (`slides/CSE620_Slides.pptx`) with live terminal demos inserted, plus a
+the slide deck (`slides/CSE_620_Cong_Hoan_&_Hozdic_Anesa_Fall_2026_Combination_&_Optimization.pptx`)
+with live terminal demos inserted, plus a
 short face-cam intro. Narrate from this script; keep within the time budget per section.
 
 ---

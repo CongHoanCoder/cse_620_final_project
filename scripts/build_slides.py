@@ -334,7 +334,8 @@ bullets_slide("Conclusions, Limitations & Next Steps", [
     "• Limitations: assumed real-instance demands, symmetrised road matrix, tuned on 6 instances,",
     "   baseline restricted to intra-route 2-opt (no cross-route moves)",
     "• With more time: 2-opt*/Or-opt for CW · memetic GA (2-opt on offspring) · adaptive mutation",
-    "• Video (5 min): [VIDEO LINK — add before submission]   ·   Report: report/overleaf/main.pdf",
+    "• Video (5 min): https://www.youtube.com/watch?v=6k1ZOp-kpg8",
+    "• GitHub: https://github.com/CongHoanCoder/cse_620_final_project",
 ])
 
 out = OUT_DIR / "CSE620_Slides.pptx"

@@ -33,14 +33,15 @@ and upload the six PNGs into a `figures/` folder.
 pdflatex main.tex && pdflatex main.tex   # two passes
 ```
 
-## Placeholder to replace before submission
+## Links in the report
 
-- `[VIDEO LINK -- add before submission, Dec 9]` — Section XIV, "Link
-  to 5 Minutes Video"
+No placeholders remain. The GitHub and YouTube links appear twice in
+`main.tex`:
 
-Search for `[VIDEO` in `main.tex`. The authors (Cong Hoan Nguyen,
-Anesa Hozdic, with UofL e-mail addresses) and the Time Plan / Team Plan
-table already carry the team names.
+- centred on the page directly below the author names (inserted with
+  `\IEEEaftertitletext{...}`, restored for conference mode by
+  `\IEEEoverridecommandlockouts`);
+- in Section XIV, "Link to 5 Minutes Video".
 
 ## Format notes
 
